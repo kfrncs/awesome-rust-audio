@@ -41,3 +41,4 @@ _(note that [vst-rs](https://github.com/RustAudio/vst-rs) examples can be found 
 - [mixjack](https://github.com/derekdreery/mixjack), a mixer for JACK using [Druid](https://github.com/linebender/druid) by [Richard Dodd](https://github.com/derekdreery) 
 - [maschine.rs](https://github.com/wrl/maschine.rs), open-source handling for Maschine Mikro mk2 by [William Light](https://github.com/wrl)
 - [alsa-rs](https://github.com/diwic/alsa-rs), ALSA bindings for Rust by [diwic](https://github.com/diwic)
+- [Rusty](https://github.com/TheGoldiestGoldy/Rusty), a free and open-source (GPL-3.0+) digital audio workstation for Linux with arrangement and session views, a drum rack, CLAP/VST3/LV2 plugin hosting, and built-in instruments (Rust ports of the mda plugins) by [Johnny Gold](https://github.com/TheGoldiestGoldy)

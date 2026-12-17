@@ -35,6 +35,7 @@ _(note that [vst-rs](https://github.com/RustAudio/vst-rs) examples can be found 
 - [Oscen](https://github.com/reedrosenbluth/oscen), a library for building modular synthesizers by [Reed Rosenbluth](https://github.com/reedrosenbluth)
 - [synthesizer-io](https://github.com/raphlinus/synthesizer-io) by [Raph Levien](https://github.com/raphlinus)
 - [midir](https://github.com/Boddlnagg/midir), a cross-platform realtime MIDI library by [Patrick Reisert](https://github.com/Boddlnagg)
+- [sound_rs](https://github.com/Neksand/sound_rs), a Rust/PyO3 audio library for Python with streaming playback, decode/resampling, editing, recording and bounded-memory WAV writing (Symphonia, rubato, cpal), by [Nurassyl Mussainov](https://github.com/Neksand)
 
 #### Linux Only
 - [loopers](https://github.com/mwylde/loopers), a graphic live looper by [Micah Wylde](https://github.com/mwylde)

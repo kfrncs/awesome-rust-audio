@@ -35,6 +35,7 @@ _(note that [vst-rs](https://github.com/RustAudio/vst-rs) examples can be found 
 - [Oscen](https://github.com/reedrosenbluth/oscen), a library for building modular synthesizers by [Reed Rosenbluth](https://github.com/reedrosenbluth)
 - [synthesizer-io](https://github.com/raphlinus/synthesizer-io) by [Raph Levien](https://github.com/raphlinus)
 - [midir](https://github.com/Boddlnagg/midir), a cross-platform realtime MIDI library by [Patrick Reisert](https://github.com/Boddlnagg)
+- [Prisjam](https://github.com/beyond009/prisjam), a local-first music practice app with on-device 6-stem splitting (ONNX/CoreML), Guitar Pro tab playback & editing, and a built-in guitar/bass amp rig (NAM/IR) by [beyond009](https://github.com/beyond009)
 
 #### Linux Only
 - [loopers](https://github.com/mwylde/loopers), a graphic live looper by [Micah Wylde](https://github.com/mwylde)

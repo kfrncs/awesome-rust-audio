@@ -22,6 +22,7 @@ _(note that [vst-rs](https://github.com/RustAudio/vst-rs) examples can be found 
 - [rusty-compressor](https://github.com/m-hilgendorf/rusty-compressor) by [Mike Hilgendorf](https://github.com/m-hilgendorf)
 - [spectral-decay](https://github.com/conundrumer/spectral-decay) by [Conundrumer](https://github.com/conundrumer)
 - [baseplug](https://github.com/wrl/baseplug), a high-level model/view/controller-ish audio plugin framework by [William Light](https://github.com/wrl)
+- [rust-audio-plugin-starter](https://github.com/rleroi/rust-audio-plugin-starter), a starter template for VST3 and CLAP plugins with example plugins, a DSP kit, an egui widget kit and tests that run without a DAW, built on [nice-plug](https://codeberg.org/RustAudio/nice-plug), by [rleroi](https://github.com/rleroi)
 
 #### GUI Examples
 - [imgui_baseview_test_vst2](https://github.com/DGriffin91/imgui_baseview_test_vst2), an example plugin using [baseview](https://github.com/RustAudio/baseview) and [imgui-rs](https://github.com/imgui-rs/imgui-rs) by [DGriffin91](https://github.com/DGriffin91)
